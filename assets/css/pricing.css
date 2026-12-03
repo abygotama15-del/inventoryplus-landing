@@ -1,0 +1,120 @@
+/*!
+ * InventoryPlus.id — Interactive Pricing Hover Spotlight & Local Preview Styles
+ */
+
+.pricing-plan-card {
+  position: relative;
+  will-change: transform, box-shadow, opacity;
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.pricing-cta-arrow {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Default slight elevation on Featured Business card at rest (desktop) */
+@media (min-width: 1024px) {
+  .pricing-plan-card--featured {
+    transform: translateY(-4px);
+  }
+}
+
+/* Interactive Mouse Hover Spotlight Effect */
+@media (hover: hover) {
+  /* Dim & scale down sibling cards slightly so the hovered card pops out clearly */
+  .pricing-cards-grid:hover .pricing-plan-card:not(:hover) {
+    transform: translateY(2px) scale(0.982);
+    opacity: 0.84;
+  }
+
+  /* Elevate & enlarge whichever card the user points their mouse at */
+  .pricing-cards-grid .pricing-plan-card:hover {
+    transform: translateY(-12px) scale(1.028);
+    opacity: 1;
+    z-index: 10;
+  }
+
+  .pricing-cards-grid .pricing-plan-card--light:hover {
+    border-color: #006B38;
+    box-shadow:
+      0 30px 64px -20px rgba(0, 107, 56, 0.3),
+      0 0 0 2px #006B38;
+  }
+
+  .pricing-cards-grid .pricing-plan-card--dark:hover {
+    border-color: #8DC600;
+    box-shadow:
+      0 34px 72px -20px rgba(5, 34, 21, 0.72),
+      0 0 0 2px #8DC600;
+  }
+
+  .pricing-plan-card--light:hover .pricing-card-cta {
+    background-color: #00582E;
+    box-shadow: 0 12px 26px -10px rgba(0, 107, 56, 0.72);
+  }
+
+  .pricing-plan-card--dark:hover .pricing-card-cta {
+    background-color: #9FD814;
+    box-shadow: 0 12px 28px -10px rgba(141, 198, 0, 0.55);
+  }
+
+  .pricing-plan-card:hover .pricing-cta-arrow {
+    transform: translateX(4px);
+  }
+}
+
+/* Keyboard Focus Accessibility */
+.pricing-plan-card:focus-within {
+  transform: translateY(-8px) scale(1.015);
+  z-index: 10;
+}
+
+.pricing-plan-card--light:focus-within {
+  border-color: #006B38;
+  box-shadow: 0 24px 52px -20px rgba(0, 107, 56, 0.28), 0 0 0 2px #006B38;
+}
+
+.pricing-plan-card--dark:focus-within {
+  border-color: #8DC600;
+  box-shadow: 0 28px 60px -20px rgba(5, 34, 21, 0.68), 0 0 0 2px #8DC600;
+}
+
+.pricing-strike {
+  text-decoration: line-through;
+  font-size: 0.8125rem;
+  opacity: 0.72;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing-plan-card,
+  .pricing-cta-arrow {
+    transition: none;
+  }
+}
+
+/* Local file:/// Friendly Fallback Notice */
+.local-file-notice {
+  max-width: 40rem;
+  margin: 5rem auto;
+  padding: 2rem;
+  border-radius: 24px;
+  border: 1px solid #CFE2D6;
+  background: #FFFFFF;
+  box-shadow: 0 20px 50px -28px rgba(6, 43, 27, 0.2);
+}
+
+.local-file-code {
+  display: block;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: #052215;
+  color: #9EE04E;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  overflow-x: auto;
+}

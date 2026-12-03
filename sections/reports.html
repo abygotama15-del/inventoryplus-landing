@@ -1,0 +1,249 @@
+<!-- 6. REPORTS & GOVERNANCE (7 INTERACTIVE REPORTS) -->
+<section id="laporan" class="border-y border-[#E5EEE8] bg-[#F4FAF6] py-20 sm:py-28">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="max-w-2xl">
+      <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#006B38]">
+        Analisis, Laporan &amp; Kontrol
+      </p>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-[#0D1F17] sm:text-4xl">
+        7 laporan operasional siap pratinjau
+        <span class="font-serif font-medium italic text-[#006B38]">dan unduh kapan saja.</span>
+      </h2>
+      <p class="mt-3 text-sm leading-relaxed text-[#3F584C] sm:text-base">
+        Tidak perlu menggabungkan banyak file setiap akhir bulan. Pilih laporan di sebelah kiri
+        untuk melihat struktur data siap pakai di InventoryPlus.
+      </p>
+    </div>
+
+    <div class="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-12">
+      <div class="space-y-2 lg:col-span-5">
+        <button
+          type="button"
+          data-report-id="rekap-hpp"
+          aria-pressed="true"
+          class="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#006B38] bg-[#006B38] px-4 py-3.5 text-left text-white shadow-[0_12px_28px_-14px_rgba(0,107,56,0.75)] transition-all"
+        >
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-bold">Rekap stok &amp; HPP</p>
+              <span data-report-cat class="rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold text-[#00582E]">Finansial</span>
+            </div>
+            <p data-report-desc class="mt-0.5 truncate text-xs text-emerald-50">Rekap nilai stok terkini dengan sheet ringkasan dan sheet per lokasi.</p>
+          </div>
+          <svg data-report-chev xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 shrink-0 translate-x-0.5 text-white transition-transform" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+
+        <button
+          type="button"
+          data-report-id="saldo-stok"
+          aria-pressed="false"
+          class="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#DFE9E3] bg-white px-4 py-3.5 text-left text-[#142B20] transition-all hover:border-[#B5D3C1]"
+        >
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-bold">Saldo stok</p>
+              <span data-report-cat class="rounded-full bg-[#E8F4EC] px-2 py-0.5 text-[10px] font-semibold text-[#006B38]">Inventaris</span>
+            </div>
+            <p data-report-desc class="mt-0.5 truncate text-xs text-[#3F584C]">Jumlah tersedia per barang dan lokasi penyimpanan aktif.</p>
+          </div>
+          <svg data-report-chev xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 shrink-0 text-[#455F52] transition-transform" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+
+        <button
+          type="button"
+          data-report-id="mutasi-stok"
+          aria-pressed="false"
+          class="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#DFE9E3] bg-white px-4 py-3.5 text-left text-[#142B20] transition-all hover:border-[#B5D3C1]"
+        >
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-bold">Mutasi stok</p>
+              <span data-report-cat class="rounded-full bg-[#E8F4EC] px-2 py-0.5 text-[10px] font-semibold text-[#006B38]">Audit Trail</span>
+            </div>
+            <p data-report-desc class="mt-0.5 truncate text-xs text-[#3F584C]">Riwayat perubahan saldo, sumber transaksi, dan saldo setelah posting.</p>
+          </div>
+          <svg data-report-chev xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 shrink-0 text-[#455F52] transition-transform" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+
+        <button
+          type="button"
+          data-report-id="pesanan-pembelian"
+          aria-pressed="false"
+          class="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#DFE9E3] bg-white px-4 py-3.5 text-left text-[#142B20] transition-all hover:border-[#B5D3C1]"
+        >
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-bold">Pesanan pembelian</p>
+              <span data-report-cat class="rounded-full bg-[#E8F4EC] px-2 py-0.5 text-[10px] font-semibold text-[#006B38]">Pembelian</span>
+            </div>
+            <p data-report-desc class="mt-0.5 truncate text-xs text-[#3F584C]">Status pesanan dan estimasi kedatangan tanpa nilai biaya untuk tim gudang.</p>
+          </div>
+          <svg data-report-chev xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 shrink-0 text-[#455F52] transition-transform" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+
+        <button
+          type="button"
+          data-report-id="po-belum-terpenuhi"
+          aria-pressed="false"
+          class="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#DFE9E3] bg-white px-4 py-3.5 text-left text-[#142B20] transition-all hover:border-[#B5D3C1]"
+        >
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-bold">PO belum terpenuhi</p>
+              <span data-report-cat class="rounded-full bg-[#E8F4EC] px-2 py-0.5 text-[10px] font-semibold text-[#006B38]">Pembelian</span>
+            </div>
+            <p data-report-desc class="mt-0.5 truncate text-xs text-[#3F584C]">Sisa kuantitas per barang pada PO yang masih terbuka, tanpa data biaya.</p>
+          </div>
+          <svg data-report-chev xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 shrink-0 text-[#455F52] transition-transform" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+
+        <button
+          type="button"
+          data-report-id="pemasok"
+          aria-pressed="false"
+          class="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#DFE9E3] bg-white px-4 py-3.5 text-left text-[#142B20] transition-all hover:border-[#B5D3C1]"
+        >
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-bold">Pemasok</p>
+              <span data-report-cat class="rounded-full bg-[#E8F4EC] px-2 py-0.5 text-[10px] font-semibold text-[#006B38]">Master Data</span>
+            </div>
+            <p data-report-desc class="mt-0.5 truncate text-xs text-[#3F584C]">Direktori pemasok aktif beserta kode, penanggung jawab, dan informasi kontak.</p>
+          </div>
+          <svg data-report-chev xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 shrink-0 text-[#455F52] transition-transform" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+
+        <button
+          type="button"
+          data-report-id="stock-opname"
+          aria-pressed="false"
+          class="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[#DFE9E3] bg-white px-4 py-3.5 text-left text-[#142B20] transition-all hover:border-[#B5D3C1]"
+        >
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <p class="text-sm font-bold">Stock opname</p>
+              <span data-report-cat class="rounded-full bg-[#E8F4EC] px-2 py-0.5 text-[10px] font-semibold text-[#006B38]">Inventaris</span>
+            </div>
+            <p data-report-desc class="mt-0.5 truncate text-xs text-[#3F584C]">Status dokumen opname per lokasi, selisih fisik, dan riwayat posting.</p>
+          </div>
+          <svg data-report-chev xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 shrink-0 text-[#455F52] transition-transform" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+      </div>
+
+      <!-- Live Report Preview Card -->
+      <div class="flex flex-col justify-between rounded-[26px] border border-[#DCE7E0] bg-white p-6 shadow-[0_20px_50px_-30px_rgba(6,43,27,0.22)] sm:p-7 lg:col-span-7">
+        <div id="report-preview-body" class="animate-panel-in">
+          <div class="flex flex-wrap items-start justify-between gap-4 border-b border-[#ECF2EE] pb-5">
+            <div>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-[#E8F6EC] px-3 py-1 text-xs font-bold text-[#006B38]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-spreadsheet h-3.5 w-3.5" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M8 13h2"></path><path d="M14 13h2"></path><path d="M8 17h2"></path><path d="M14 17h2"></path></svg>
+                <span id="report-format">XLSX Multi-Sheet</span>
+              </span>
+              <h3 id="report-title" class="mt-3 text-2xl font-extrabold text-[#0D1F17]">Rekap stok &amp; HPP</h3>
+              <p id="report-description" class="mt-1 text-sm text-[#3F584C]">
+                Rekap nilai stok terkini dengan sheet ringkasan dan sheet per lokasi.
+              </p>
+            </div>
+            <div class="rounded-2xl border border-[#DFECE4] bg-[#F5FBF7] px-4 py-3 text-right">
+              <p id="report-metric" class="font-mono text-lg font-extrabold text-[#006B38]">Rp 486.450.000</p>
+              <p id="report-metric-label" class="text-[11px] text-[#3F584C]">Total nilai persediaan lintas 4 lokasi</p>
+            </div>
+          </div>
+
+          <div class="mt-5 overflow-x-auto rounded-2xl border border-[#E6EEE9]">
+            <table class="w-full min-w-[460px] text-left text-xs">
+              <thead class="bg-[#F2F8F4] text-[10px] font-bold uppercase tracking-wider text-[#3F584C]">
+                <tr id="report-thead-row">
+                  <th scope="col" class="px-4 py-3">Lokasi</th>
+                  <th scope="col" class="px-4 py-3">SKU Aktif</th>
+                  <th scope="col" class="px-4 py-3">Total Qty</th>
+                  <th scope="col" class="px-4 py-3 text-right">Nilai Persediaan (HPP)</th>
+                </tr>
+              </thead>
+              <tbody id="report-tbody" class="divide-y divide-[#EEF3F0] bg-white">
+                <tr class="hover:bg-[#FAFDFB]">
+                  <td class="px-4 py-3 font-mono font-semibold text-[#0D1F17]">Gudang Pusat</td>
+                  <td class="px-4 py-3 text-[#354E42]">96 SKU</td>
+                  <td class="px-4 py-3 text-[#354E42]">4.280</td>
+                  <td class="px-4 py-3 text-right font-mono font-bold text-[#006B38]">Rp 312.900.000</td>
+                </tr>
+                <tr class="hover:bg-[#FAFDFB]">
+                  <td class="px-4 py-3 font-mono font-semibold text-[#0D1F17]">Office</td>
+                  <td class="px-4 py-3 text-[#354E42]">52 SKU</td>
+                  <td class="px-4 py-3 text-[#354E42]">640</td>
+                  <td class="px-4 py-3 text-right font-mono font-bold text-[#006B38]">Rp 68.150.000</td>
+                </tr>
+                <tr class="hover:bg-[#FAFDFB]">
+                  <td class="px-4 py-3 font-mono font-semibold text-[#0D1F17]">Gudang Barat</td>
+                  <td class="px-4 py-3 text-[#354E42]">64 SKU</td>
+                  <td class="px-4 py-3 text-[#354E42]">1.920</td>
+                  <td class="px-4 py-3 text-right font-mono font-bold text-[#006B38]">Rp 105.400.000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-[#F4FAF6] px-4 py-3 text-xs">
+          <span class="text-[#3D574B]">Pratinjau otomatis terhubung ke transaksi yang sudah diposting.</span>
+          <span class="inline-flex items-center gap-1.5 font-bold text-[#006B38]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download h-3.5 w-3.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+            Siap ekspor sekali klik di aplikasi
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Governance Highlight Cards -->
+    <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+      <div class="rounded-[24px] border border-[#DCE7E0] bg-white p-6">
+        <div class="flex items-center gap-3">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EAF6EE] text-[#006B38]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-ring h-5 w-5" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M22 8c0-2.3-.8-4.3-2-6"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path><path d="M4 2C2.8 3.7 2 5.7 2 8"></path></svg>
+          </span>
+          <div>
+            <h3 class="text-base font-bold text-[#0D1F17]">Peringatan Stok Minimum Otomatis</h3>
+            <p class="text-xs text-[#435C50]">Cegah kehabisan barang sebelum operasional terhenti.</p>
+          </div>
+        </div>
+        <div class="mt-5 rounded-2xl border border-[#D4EAD9] bg-[#F2FBF5] p-4">
+          <div class="flex items-center justify-between gap-2">
+            <p class="text-sm font-bold text-[#0D1F17]">Stok rendah: MB-01</p>
+            <span class="text-xs font-semibold text-[#006B38]">Tandai dibaca</span>
+          </div>
+          <p class="mt-1 text-xs text-[#3D574B]">Kemasan Box Kraft M di Office tersedia 50; batas pemesanan 50.</p>
+          <p class="mt-2 font-mono text-[11px] text-[#435C50]">28/11/2026, 12.48.31</p>
+        </div>
+      </div>
+
+      <div class="rounded-[24px] border border-[#DCE7E0] bg-white p-6">
+        <div class="flex items-center gap-3">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EAF6EE] text-[#006B38]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-5 w-5" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          </span>
+          <div>
+            <h3 class="text-base font-bold text-[#0D1F17]">Workspace Multi-Tenant &amp; Audit Trail</h3>
+            <p class="text-xs text-[#435C50]">Data tiap organisasi terisolasi dengan kontrol izin terperinci.</p>
+          </div>
+        </div>
+        <div class="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          <div class="rounded-xl border border-[#E5EEE8] bg-[#FAFDFB] p-3.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock h-4 w-4 text-[#006B38]" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            <p class="mt-2 text-xs font-bold text-[#0D1F17]">Pemisahan Data Biaya</p>
+            <p class="mt-0.5 text-[11px] leading-relaxed text-[#435C50]">
+              Laporan PO gudang bebas data harga, sementara HPP khusus akses berwenang.
+            </p>
+          </div>
+          <div class="rounded-xl border border-[#E5EEE8] bg-[#FAFDFB] p-3.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-4 w-4 text-[#006B38]" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+            <p class="mt-2 text-xs font-bold text-[#0D1F17]">Jejak Posting Permanen</p>
+            <p class="mt-0.5 text-[11px] leading-relaxed text-[#435C50]">
+              Setiap saldo awal, penerimaan, transfer, opname, dan depresiasi terekam kronologis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<template data-ls="</body>"></template>

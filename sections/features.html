@@ -1,0 +1,602 @@
+<!-- 3. FEATURE SHOWCASE (5 TABS + 5 NESTED INTERACTIVE SIMULATIONS) -->
+<section id="fitur" class="py-20 sm:py-28">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="max-w-2xl">
+      <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#006B38]">
+        Arsitektur Modul Terpadu
+      </p>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-[#0D1F17] sm:text-4xl">
+        Semua kebutuhan operasional,
+        <span class="font-serif font-medium italic text-[#006B38]">terhubung tanpa sekat.</span>
+      </h2>
+      <p class="mt-4 text-base leading-relaxed text-[#3F584C]">
+        Klik setiap modul di bawah untuk mencoba simulasi antarmuka asli InventoryPlus—mulai
+        dari pemindaian barcode, alur PO, hingga perhitungan depresiasi aset otomatis.
+      </p>
+    </div>
+
+    <div
+      class="mt-9 flex gap-2 overflow-x-auto pb-2"
+      role="tablist"
+      aria-label="Modul utama InventoryPlus"
+    >
+      <button
+        id="feature-tab-inventaris"
+        type="button"
+        role="tab"
+        aria-selected="true"
+        aria-controls="feature-panel"
+        tabindex="0"
+        data-feature-tab="inventaris"
+        class="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border border-[#006B38] bg-[#006B38] px-4 py-2.5 text-sm font-semibold text-white shadow-[0_10px_24px_-12px_rgba(0,107,56,0.7)] transition-all"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-boxes h-4 w-4" aria-hidden="true"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"></path><path d="m7 16.5-4.74-2.85"></path><path d="m7 16.5 5-3"></path><path d="M7 16.5v5.17"></path><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"></path><path d="m17 16.5-5-3"></path><path d="m17 16.5 4.74-2.85"></path><path d="M17 16.5v5.17"></path><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"></path><path d="M12 8 7.26 5.15"></path><path d="m12 8 4.74-2.85"></path><path d="M12 13.5V8"></path></svg>
+        <span>Inventaris &amp; Stok</span>
+      </button>
+      <button
+        id="feature-tab-pembelian"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="feature-panel"
+        tabindex="-1"
+        data-feature-tab="pembelian"
+        class="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border border-[#D3E1D9] bg-white px-4 py-2.5 text-sm font-semibold text-[#2F483C] transition-all hover:border-[#9EC4AE] hover:text-[#006B38]"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag h-4 w-4" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        <span>Alur Pembelian</span>
+      </button>
+      <button
+        id="feature-tab-aset"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="feature-panel"
+        tabindex="-1"
+        data-feature-tab="aset"
+        class="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border border-[#D3E1D9] bg-white px-4 py-2.5 text-sm font-semibold text-[#2F483C] transition-all hover:border-[#9EC4AE] hover:text-[#006B38]"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers h-4 w-4" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg>
+        <span>Aset &amp; Depresiasi</span>
+      </button>
+      <button
+        id="feature-tab-laporan"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="feature-panel"
+        tabindex="-1"
+        data-feature-tab="laporan"
+        class="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border border-[#D3E1D9] bg-white px-4 py-2.5 text-sm font-semibold text-[#2F483C] transition-all hover:border-[#9EC4AE] hover:text-[#006B38]"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column h-4 w-4" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+        <span>Laporan &amp; HPP</span>
+      </button>
+      <button
+        id="feature-tab-akses"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="feature-panel"
+        tabindex="-1"
+        data-feature-tab="akses"
+        class="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border border-[#D3E1D9] bg-white px-4 py-2.5 text-sm font-semibold text-[#2F483C] transition-all hover:border-[#9EC4AE] hover:text-[#006B38]"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-4 w-4" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        <span>Master &amp; Akses Tim</span>
+      </button>
+    </div>
+
+    <!-- Feature Detail Panel -->
+    <div
+      id="feature-panel"
+      role="tabpanel"
+      aria-labelledby="feature-tab-inventaris"
+      class="mt-8 rounded-[28px] border border-[#DFE9E3] bg-[#F4FAF6] p-6 sm:p-10"
+    >
+      <div id="feature-panel-grid" class="animate-panel-in grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+        <!-- Left Narrative -->
+        <div class="lg:col-span-5">
+          <span id="feature-eyebrow" class="inline-flex rounded-full bg-[#E2F4E8] px-3 py-1 text-xs font-bold text-[#006B38]">
+            Modul Inventaris
+          </span>
+          <h3 id="feature-title" class="mt-4 text-2xl font-extrabold leading-snug tracking-tight text-[#0D1F17] sm:text-[28px]">
+            Saldo stok per lokasi yang selalu akurat dan siap audit
+          </h3>
+          <p id="feature-description" class="mt-3 text-sm leading-relaxed text-[#3D574B] sm:text-[15px]">
+            Catat saldo awal, pindai barcode saat operasional harian, lakukan transfer antar gudang, hingga jadwalkan stock opname dengan selisih yang langsung terekam di riwayat mutasi.
+          </p>
+
+          <ul id="feature-bullets" class="mt-6 space-y-3">
+            <li class="flex items-start gap-2.5 text-sm text-[#1E362B]">
+              <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#006B38] text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+              <span>Scan barcode instan untuk cek saldo &amp; percepat pencatatan barang keluar-masuk</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-[#1E362B]">
+              <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#006B38] text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+              <span>Transfer stok antar lokasi lengkap dengan dokumen pengiriman &amp; status penerimaan</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-[#1E362B]">
+              <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#006B38] text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-3 w-3" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+              <span>Stock opname terjadwal (SO) dengan perbandingan jumlah fisik vs sistem otomatis</span>
+            </li>
+          </ul>
+
+          <div id="feature-tags" class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-lg border border-[#D2E2D8] bg-white px-2.5 py-1 text-xs font-medium text-[#354F42]">Saldo Stok</span>
+            <span class="rounded-lg border border-[#D2E2D8] bg-white px-2.5 py-1 text-xs font-medium text-[#354F42]">Scan Barcode</span>
+            <span class="rounded-lg border border-[#D2E2D8] bg-white px-2.5 py-1 text-xs font-medium text-[#354F42]">Transfer Stok</span>
+            <span class="rounded-lg border border-[#D2E2D8] bg-white px-2.5 py-1 text-xs font-medium text-[#354F42]">Stock Opname</span>
+            <span class="rounded-lg border border-[#D2E2D8] bg-white px-2.5 py-1 text-xs font-medium text-[#354F42]">Riwayat Mutasi</span>
+          </div>
+        </div>
+
+        <!-- Right Simulation Mockup -->
+        <div class="lg:col-span-7">
+          <!-- Sim 1: Inventaris -->
+          <div data-sim-panel="inventaris" class="rounded-2xl border border-[#DCE7E0] bg-white p-5 shadow-[0_18px_45px_-28px_rgba(6,43,27,0.22)]">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#EDF2EF] pb-4">
+              <div>
+                <p class="text-[11px] font-semibold text-[#006B38]">Inventaris</p>
+                <h4 id="inv-title" class="text-lg font-bold text-[#0D1F17]">Saldo stok</h4>
+              </div>
+              <div class="flex items-center gap-2">
+                <button
+                  id="inv-scan-btn"
+                  type="button"
+                  aria-pressed="false"
+                  class="inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-xl border border-[#CFE0D6] bg-white px-3 py-2 text-xs font-semibold text-[#1E372B] transition-all hover:border-[#006B38]"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-barcode h-3.5 w-3.5" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M8 7v10"></path><path d="M12 7v10"></path><path d="M17 7v10"></path></svg>
+                  <span id="inv-scan-label">Scan barcode</span>
+                </button>
+                <div class="flex rounded-xl bg-[#EEF5F1] p-1">
+                  <button
+                    type="button"
+                    data-inv-view="saldo"
+                    aria-pressed="true"
+                    class="min-h-8 cursor-pointer rounded-lg bg-[#006B38] px-3 py-1.5 text-xs font-semibold text-white transition-colors"
+                  >
+                    Saldo
+                  </button>
+                  <button
+                    type="button"
+                    data-inv-view="opname"
+                    aria-pressed="false"
+                    class="min-h-8 cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold text-[#3B5347] transition-colors"
+                  >
+                    Opname
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div id="inv-view-saldo" class="mt-4 space-y-4">
+              <div class="grid grid-cols-3 gap-2.5">
+                <div class="rounded-xl border border-[#E7EFEA] bg-[#FAFDFB] p-3">
+                  <p class="text-[11px] font-medium text-[#455F52]">Barang masuk</p>
+                  <p class="mt-1 text-xl font-extrabold text-[#006B38]">+59</p>
+                </div>
+                <div class="rounded-xl border border-[#E7EFEA] bg-[#FAFDFB] p-3">
+                  <p class="text-[11px] font-medium text-[#455F52]">Barang keluar</p>
+                  <p class="mt-1 text-xl font-extrabold text-[#A12828]">-9</p>
+                </div>
+                <div class="rounded-xl border border-[#E7EFEA] bg-[#FAFDFB] p-3">
+                  <p class="text-[11px] font-medium text-[#455F52]">Perubahan (net)</p>
+                  <p class="mt-1 text-xl font-extrabold text-[#006B38]">+50</p>
+                </div>
+              </div>
+
+              <div class="overflow-hidden rounded-xl border border-[#E6EEE9]">
+                <div class="grid grid-cols-12 bg-[#F2F8F4] px-3.5 py-2 text-[10px] font-bold uppercase tracking-wider text-[#3F584C]">
+                  <span class="col-span-6">Nama Barang</span>
+                  <span class="col-span-3">Lokasi</span>
+                  <span class="col-span-3 text-right">Saldo Stok</span>
+                </div>
+                <div class="divide-y divide-[#EEF3F0] text-xs">
+                  <div id="inv-row-mb01" class="grid grid-cols-12 items-center bg-white px-3.5 py-2.5 transition-colors">
+                    <div class="col-span-6">
+                      <p class="font-semibold text-[#11261C]">Kemasan Box Kraft M</p>
+                      <p class="font-mono text-[10px] text-[#455F52]">MB-01</p>
+                    </div>
+                    <span class="col-span-3 text-[#3F584C]">Office</span>
+                    <span class="col-span-3 text-right font-mono font-bold text-[#0D1F17]">50</span>
+                  </div>
+                  <div class="grid grid-cols-12 items-center bg-white px-3.5 py-2.5 transition-colors">
+                    <div class="col-span-6">
+                      <p class="font-semibold text-[#11261C]">Scanner Barcode Wireless</p>
+                      <p class="font-mono text-[10px] text-[#455F52]">EL-14</p>
+                    </div>
+                    <span class="col-span-3 text-[#3F584C]">Gudang Pusat</span>
+                    <span class="col-span-3 text-right font-mono font-bold text-[#0D1F17]">18</span>
+                  </div>
+                  <div class="grid grid-cols-12 items-center bg-white px-3.5 py-2.5 transition-colors">
+                    <div class="col-span-6">
+                      <p class="font-semibold text-[#11261C]">Label Thermal 100x150</p>
+                      <p class="font-mono text-[10px] text-[#455F52]">BH-08</p>
+                    </div>
+                    <span class="col-span-3 text-[#3F584C]">Gudang Barat</span>
+                    <span class="col-span-3 text-right font-mono font-bold text-[#0D1F17]">240</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="inv-view-opname" class="mt-4 hidden space-y-3">
+              <div class="flex items-center justify-between rounded-xl border border-[#D4E9DA] bg-[#F2FAF4] p-3.5">
+                <div>
+                  <p class="font-mono text-xs font-bold text-[#0D1F17]">SO-FA3673DDB4E0D95</p>
+                  <p class="text-[11px] text-[#3F584C]">Dokumen #1 · Lokasi Office · 28 Nov 2026</p>
+                </div>
+                <span class="inline-flex items-center gap-1 rounded-full bg-[#006B38] px-2.5 py-1 text-[10px] font-semibold text-white">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-3 w-3" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="m9 14 2 2 4-4"></path></svg>
+                  Diposting
+                </span>
+              </div>
+              <div class="rounded-xl border border-[#E6EEE9] p-3.5 text-xs">
+                <div class="flex items-center justify-between font-medium text-[#455F52]">
+                  <span>Stok Sistem</span>
+                  <span>Stok Fisik</span>
+                  <span>Penyesuaian</span>
+                </div>
+                <div class="mt-2 flex items-center justify-between font-mono text-sm font-bold">
+                  <span class="text-[#11261C]">59 unit</span>
+                  <span class="text-[#006B38]">50 unit</span>
+                  <span class="rounded-md bg-[#FCECEC] px-2 py-0.5 text-[#9E2424]">-9 unit</span>
+                </div>
+                <p class="mt-3 flex items-center gap-1.5 text-[11px] text-[#3F584C]">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left-right h-3.5 w-3.5 text-[#006B38]" aria-hidden="true"><path d="M8 3 4 7l4 4"></path><path d="M4 7h16"></path><path d="m16 21 4-4-4-4"></path><path d="M20 17H4"></path></svg>
+                  Penyesuaian otomatis dicatat ke Riwayat Stok beserta penanggung jawab.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sim 2: Pembelian -->
+          <div data-sim-panel="pembelian" class="hidden rounded-2xl border border-[#DCE7E0] bg-white p-5 shadow-[0_18px_45px_-28px_rgba(6,43,27,0.22)]">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#EDF2EF] pb-4">
+              <div>
+                <p class="text-[11px] font-semibold text-[#006B38]">Pembelian</p>
+                <h4 id="pembelian-title" class="text-lg font-bold text-[#0D1F17]">Alur PR → PO → Penerimaan</h4>
+              </div>
+              <div class="flex rounded-xl bg-[#EEF5F1] p-1">
+                <button
+                  type="button"
+                  data-pembelian-mode="po"
+                  aria-pressed="true"
+                  class="min-h-8 cursor-pointer rounded-lg bg-[#006B38] px-3 py-1.5 text-xs font-semibold text-white transition-colors"
+                >
+                  Alur PO
+                </button>
+                <button
+                  type="button"
+                  data-pembelian-mode="direct"
+                  aria-pressed="false"
+                  class="min-h-8 cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold text-[#3B5347] transition-colors"
+                >
+                  Langsung
+                </button>
+              </div>
+            </div>
+
+            <div id="pembelian-view-po" class="mt-4 space-y-2.5">
+              <div class="flex items-center justify-between gap-3 rounded-xl border border-[#E6EEE9] bg-[#FAFDFB] px-3.5 py-2.5">
+                <div class="flex min-w-0 items-center gap-3">
+                  <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#E6F4EB] text-[11px] font-bold text-[#006B38]">1</span>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-medium text-[#455F52]">Permintaan (PR)</p>
+                    <p class="truncate font-mono text-xs font-bold text-[#0D1F17]">PR-81783170AE73CDE1</p>
+                    <p class="truncate text-[11px] text-[#455F52]">Lokasi Office · Dibutuhkan 30 Nov 2026</p>
+                  </div>
+                </div>
+                <span class="shrink-0 rounded-full bg-[#E6F6EC] px-2.5 py-1 text-[10px] font-semibold text-[#006B38]">Disetujui</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 rounded-xl border border-[#E6EEE9] bg-[#FAFDFB] px-3.5 py-2.5">
+                <div class="flex min-w-0 items-center gap-3">
+                  <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#E6F4EB] text-[11px] font-bold text-[#006B38]">2</span>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-medium text-[#455F52]">Pesanan (PO)</p>
+                    <p class="truncate font-mono text-xs font-bold text-[#0D1F17]">PO-17464C05DF2677BD</p>
+                    <p class="truncate text-[11px] text-[#455F52]">Pemasok WJBAR (PM-001) · 200 pack</p>
+                  </div>
+                </div>
+                <span class="shrink-0 rounded-full bg-[#E6F0FD] px-2.5 py-1 text-[10px] font-semibold text-[#144B8F]">Dipesan</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 rounded-xl border border-[#E6EEE9] bg-[#FAFDFB] px-3.5 py-2.5">
+                <div class="flex min-w-0 items-center gap-3">
+                  <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#E6F4EB] text-[11px] font-bold text-[#006B38]">3</span>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-medium text-[#455F52]">Penerimaan (GR)</p>
+                    <p class="truncate font-mono text-xs font-bold text-[#0D1F17]">GR-EBA80A1F0765A5DA</p>
+                    <p class="truncate text-[11px] text-[#455F52]">PO #1 · Diterima penuh di Gudang Pusat</p>
+                  </div>
+                </div>
+                <span class="shrink-0 rounded-full bg-[#006B38] px-2.5 py-1 text-[10px] font-semibold text-white">Stok +200</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 rounded-xl border border-[#E6EEE9] bg-[#FAFDFB] px-3.5 py-2.5">
+                <div class="flex min-w-0 items-center gap-3">
+                  <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#E6F4EB] text-[11px] font-bold text-[#006B38]">4</span>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-medium text-[#455F52]">Pembayaran &amp; Invoice</p>
+                    <p class="truncate font-mono text-xs font-bold text-[#0D1F17]">INV-2026-1142</p>
+                    <p class="truncate text-[11px] text-[#455F52]">PO siap dibayar · Tagihan terverifikasi</p>
+                  </div>
+                </div>
+                <span class="shrink-0 rounded-full bg-[#FEF3D9] px-2.5 py-1 text-[10px] font-semibold text-[#804B00]">Siap Bayar</span>
+              </div>
+            </div>
+
+            <div id="pembelian-view-direct" class="mt-4 hidden space-y-3.5">
+              <div class="rounded-xl border border-[#D8E9DD] bg-[#F4FBF6] p-4">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-[#006B38]">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-receipt-text h-4 w-4" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"></path><path d="M14 8H8"></path><path d="M16 12H8"></path><path d="M13 16H8"></path></svg>
+                  Catat Pembelian + Lampirkan Nota
+                </span>
+                <p class="mt-1 text-xs leading-relaxed text-[#3F584C]">
+                  Untuk belanja operasional cepat tanpa PR/PO. Setelah dikonfirmasi, saldo stok lokasi tujuan bertambah otomatis.
+                </p>
+                <div class="mt-3.5 grid grid-cols-2 gap-2.5 text-xs">
+                  <div class="rounded-lg border border-[#E5EEE8] bg-white p-2.5">
+                    <p class="text-[10px] font-medium text-[#455F52]">Toko / Sumber</p>
+                    <p class="mt-0.5 font-semibold text-[#11261C]">Toko Mitra Kemasan</p>
+                  </div>
+                  <div class="rounded-lg border border-[#E5EEE8] bg-white p-2.5">
+                    <p class="text-[10px] font-medium text-[#455F52]">Lokasi Penerimaan</p>
+                    <p class="mt-0.5 font-semibold text-[#11261C]">Office · Lampiran Nota.pdf</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center justify-between rounded-xl border border-[#E6EEE9] px-4 py-3 text-xs">
+                <span class="font-medium text-[#3F584C]">Status penambahan stok</span>
+                <span class="inline-flex items-center gap-1.5 font-bold text-[#006B38]">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check h-4 w-4" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                  Terkonfirmasi &amp; Masuk Mutasi
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sim 3: Aset & Depresiasi -->
+          <div data-sim-panel="aset" class="hidden rounded-2xl border border-[#DCE7E0] bg-white p-5 shadow-[0_18px_45px_-28px_rgba(6,43,27,0.22)]">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#EDF2EF] pb-4">
+              <div>
+                <p class="text-[11px] font-semibold text-[#006B38]">Manajemen Aset</p>
+                <h4 class="text-lg font-bold text-[#0D1F17]">Depresiasi aset (Garis Lurus)</h4>
+              </div>
+              <div class="flex items-center gap-2">
+                <select
+                  id="aset-period-select"
+                  aria-label="Periode depresiasi"
+                  class="min-h-9 rounded-xl border border-[#CFE0D6] bg-[#FAFDFB] px-3 py-1.5 text-xs font-semibold text-[#183326] focus:border-[#006B38] focus:outline-none"
+                >
+                  <option value="Nov 2026" selected>Nov 2026</option>
+                  <option value="Des 2026">Des 2026</option>
+                  <option value="Jan 2027">Jan 2027</option>
+                </select>
+                <button
+                  id="aset-calc-btn"
+                  type="button"
+                  class="inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-xl bg-[#006B38] px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#00582E]"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-refresh-cw h-3.5 w-3.5" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d="M8 16H3v5"></path></svg>
+                  Hitung preview
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-4 overflow-hidden rounded-xl border border-[#E6EEE9]">
+              <div class="grid grid-cols-12 bg-[#F2F8F4] px-3.5 py-2 text-[10px] font-bold uppercase tracking-wider text-[#3F584C]">
+                <span class="col-span-5">Tag &amp; Klasifikasi</span>
+                <span class="col-span-3 text-right">Penyusutan / Bln</span>
+                <span id="aset-col-period" class="col-span-4 text-right">Akumulasi (Nov 2026)</span>
+              </div>
+              <div class="divide-y divide-[#EEF3F0] text-xs">
+                <div class="grid grid-cols-12 items-center px-3.5 py-2.5">
+                  <div class="col-span-5 pr-2">
+                    <p class="font-semibold text-[#11261C]">Forklift Elektrik 1.5T</p>
+                    <div class="mt-0.5 flex flex-wrap items-center gap-1.5">
+                      <span class="font-mono text-[10px] text-[#455F52]">AST-001</span>
+                      <span class="rounded bg-[#E8F4EC] px-1.5 py-0.5 font-mono text-[9px] font-semibold text-[#006B38]">LEVEL_3 · Heavy</span>
+                    </div>
+                  </div>
+                  <span id="aset-monthly-0" class="col-span-3 text-right font-mono font-semibold text-[#233E31]">Rp 2.450.000</span>
+                  <span id="aset-acc-0" class="col-span-4 text-right font-mono font-bold text-[#006B38]">Rp 17.150.000</span>
+                </div>
+                <div class="grid grid-cols-12 items-center px-3.5 py-2.5">
+                  <div class="col-span-5 pr-2">
+                    <p class="font-semibold text-[#11261C]">Server Rack &amp; UPS 3kVA</p>
+                    <div class="mt-0.5 flex flex-wrap items-center gap-1.5">
+                      <span class="font-mono text-[10px] text-[#455F52]">AST-014</span>
+                      <span class="rounded bg-[#E8F4EC] px-1.5 py-0.5 font-mono text-[9px] font-semibold text-[#006B38]">LEVEL_2 · Medium</span>
+                    </div>
+                  </div>
+                  <span id="aset-monthly-1" class="col-span-3 text-right font-mono font-semibold text-[#233E31]">Rp 650.000</span>
+                  <span id="aset-acc-1" class="col-span-4 text-right font-mono font-bold text-[#006B38]">Rp 4.550.000</span>
+                </div>
+                <div class="grid grid-cols-12 items-center px-3.5 py-2.5">
+                  <div class="col-span-5 pr-2">
+                    <p class="font-semibold text-[#11261C]">Handheld Barcode PDA</p>
+                    <div class="mt-0.5 flex flex-wrap items-center gap-1.5">
+                      <span class="font-mono text-[10px] text-[#455F52]">AST-029</span>
+                      <span class="rounded bg-[#E8F4EC] px-1.5 py-0.5 font-mono text-[9px] font-semibold text-[#006B38]">LEVEL_1 · Light</span>
+                    </div>
+                  </div>
+                  <span id="aset-monthly-2" class="col-span-3 text-right font-mono font-semibold text-[#233E31]">Rp 185.000</span>
+                  <span id="aset-acc-2" class="col-span-4 text-right font-mono font-bold text-[#006B38]">Rp 1.295.000</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-3.5 flex items-center justify-between rounded-xl bg-[#F2FAF4] px-3.5 py-2.5 text-xs">
+              <span class="inline-flex items-center gap-1.5 text-[#2F4E3E]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator h-3.5 w-3.5 text-[#006B38]" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="16" x2="16" y1="14" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg>
+                <span id="aset-footer-period">Siap posting 3 aset untuk periode Nov 2026</span>
+              </span>
+              <span id="aset-footer-total" class="font-mono font-bold text-[#006B38]">Rp 3.285.000</span>
+            </div>
+          </div>
+
+          <!-- Sim 4: Laporan & HPP -->
+          <div data-sim-panel="laporan" class="hidden rounded-2xl border border-[#DCE7E0] bg-white p-5 shadow-[0_18px_45px_-28px_rgba(6,43,27,0.22)]">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#EDF2EF] pb-4">
+              <div>
+                <p class="text-[11px] font-semibold text-[#006B38]">Analisis</p>
+                <h4 class="text-lg font-bold text-[#0D1F17]">Rekap stok &amp; HPP</h4>
+              </div>
+              <div class="flex rounded-xl bg-[#EEF5F1] p-1">
+                <button
+                  type="button"
+                  data-laporan-sheet="ringkasan"
+                  aria-pressed="true"
+                  class="min-h-8 cursor-pointer rounded-lg bg-[#006B38] px-3 py-1.5 text-xs font-semibold text-white transition-colors"
+                >
+                  Sheet Ringkasan
+                </button>
+                <button
+                  type="button"
+                  data-laporan-sheet="lokasi"
+                  aria-pressed="false"
+                  class="min-h-8 cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold text-[#3B5347] transition-colors"
+                >
+                  Sheet Per Lokasi
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-4 rounded-xl border border-[#E6EEE9] bg-[#FAFDFB] p-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-[#006B38]">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-spreadsheet h-4 w-4" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M8 13h2"></path><path d="M14 13h2"></path><path d="M8 17h2"></path><path d="M14 17h2"></path></svg>
+                  <span id="laporan-sheet-heading">Ringkasan Nilai Persediaan Organisasi</span>
+                </span>
+                <span class="rounded-full bg-[#E5F6EB] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#006B38]">
+                  XLSX Siap Unduh
+                </span>
+              </div>
+
+              <div id="laporan-rows-ringkasan" class="mt-3.5 space-y-2 text-xs">
+                <div class="flex items-center justify-between rounded-lg border border-[#E6EEE9] bg-white px-3 py-2.5">
+                  <div>
+                    <p class="font-semibold text-[#11261C]">Gudang Pusat</p>
+                    <p class="text-[11px] text-[#455F52]">96 SKU · 4.280 unit</p>
+                  </div>
+                  <span class="font-mono font-bold text-[#006B38]">Rp 312.900.000</span>
+                </div>
+                <div class="flex items-center justify-between rounded-lg border border-[#E6EEE9] bg-white px-3 py-2.5">
+                  <div>
+                    <p class="font-semibold text-[#11261C]">Gudang Barat</p>
+                    <p class="text-[11px] text-[#455F52]">64 SKU · 1.920 unit</p>
+                  </div>
+                  <span class="font-mono font-bold text-[#006B38]">Rp 105.400.000</span>
+                </div>
+                <div class="flex items-center justify-between rounded-lg border border-[#E6EEE9] bg-white px-3 py-2.5">
+                  <div>
+                    <p class="font-semibold text-[#11261C]">Office</p>
+                    <p class="text-[11px] text-[#455F52]">52 SKU · 640 unit</p>
+                  </div>
+                  <span class="font-mono font-bold text-[#006B38]">Rp 68.150.000</span>
+                </div>
+              </div>
+
+              <div id="laporan-rows-lokasi" class="mt-3.5 hidden space-y-2 text-xs">
+                <div class="flex items-center justify-between rounded-lg border border-[#E6EEE9] bg-white px-3 py-2.5">
+                  <div>
+                    <p class="font-semibold text-[#11261C]">Kemasan Box Kraft M (MB-01)</p>
+                    <p class="text-[11px] text-[#455F52]">50 pack · HPP Rp 42.000</p>
+                  </div>
+                  <span class="font-mono font-bold text-[#006B38]">Rp 2.100.000</span>
+                </div>
+                <div class="flex items-center justify-between rounded-lg border border-[#E6EEE9] bg-white px-3 py-2.5">
+                  <div>
+                    <p class="font-semibold text-[#11261C]">Plastik Polymailer L (BH-04)</p>
+                    <p class="text-[11px] text-[#455F52]">420 pack · HPP Rp 38.500</p>
+                  </div>
+                  <span class="font-mono font-bold text-[#006B38]">Rp 16.170.000</span>
+                </div>
+                <div class="flex items-center justify-between rounded-lg border border-[#E6EEE9] bg-white px-3 py-2.5">
+                  <div>
+                    <p class="font-semibold text-[#11261C]">Lakban Bening 48mm (PK-22)</p>
+                    <p class="text-[11px] text-[#455F52]">185 roll · HPP Rp 14.000</p>
+                  </div>
+                  <span class="font-mono font-bold text-[#006B38]">Rp 2.590.000</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sim 5: Master & Akses Tim (RBAC) -->
+          <div data-sim-panel="akses" class="hidden rounded-2xl border border-[#DCE7E0] bg-white p-5 shadow-[0_18px_45px_-28px_rgba(6,43,27,0.22)]">
+            <div class="flex items-center justify-between border-b border-[#EDF2EF] pb-4">
+              <div>
+                <p class="text-[11px] font-semibold text-[#006B38]">Pengaturan</p>
+                <h4 class="text-lg font-bold text-[#0D1F17]">Akses tim &amp; Role (RBAC)</h4>
+              </div>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-[#EDF7F0] px-3 py-1 text-[11px] font-semibold text-[#006B38]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-3.5 w-3.5" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                3 Role Aktif
+              </span>
+            </div>
+
+            <div class="mt-4 flex flex-wrap gap-2">
+              <button
+                type="button"
+                data-akses-role="0"
+                aria-pressed="true"
+                class="cursor-pointer rounded-xl border border-[#006B38] bg-[#EBF7EF] px-3 py-2 text-left text-xs text-[#00582E] transition-all"
+              >
+                <p class="font-bold">Tenant Administrator</p>
+                <p class="font-mono text-[10px] text-[#3F584C]">tenant_admin</p>
+              </button>
+              <button
+                type="button"
+                data-akses-role="1"
+                aria-pressed="false"
+                class="cursor-pointer rounded-xl border border-[#DCE7E0] bg-white px-3 py-2 text-left text-xs text-[#3F584C] transition-all hover:border-[#BFD7C8]"
+              >
+                <p class="font-bold">Kepala Gudang</p>
+                <p class="font-mono text-[10px] text-[#3F584C]">warehouse_lead</p>
+              </button>
+              <button
+                type="button"
+                data-akses-role="2"
+                aria-pressed="false"
+                class="cursor-pointer rounded-xl border border-[#DCE7E0] bg-white px-3 py-2 text-left text-xs text-[#3F584C] transition-all hover:border-[#BFD7C8]"
+              >
+                <p class="font-bold">Finance &amp; Audit</p>
+                <p class="font-mono text-[10px] text-[#3F584C]">finance_auditor</p>
+              </button>
+            </div>
+
+            <div class="mt-4 space-y-2 rounded-xl border border-[#E6EEE9] bg-[#FAFDFB] p-3.5">
+              <div class="flex items-center justify-between pb-1">
+                <span id="akses-role-heading" class="text-xs font-bold text-[#0D1F17]">Izin untuk Tenant Administrator</span>
+                <span id="akses-role-type" class="rounded-md border border-[#DCE6E0] bg-white px-2 py-0.5 text-[10px] font-semibold text-[#3F584C]">
+                  Jenis: Sistem
+                </span>
+              </div>
+              <div id="akses-perms-list" class="space-y-2">
+                <div class="flex items-center justify-between rounded-lg border border-[#ECF2EE] bg-white px-3 py-2 text-xs">
+                  <span class="text-[#1F372C]">Kelola Master Data &amp; Role</span>
+                  <span class="inline-flex items-center gap-1 rounded-full bg-[#E6F6EC] px-2.5 py-0.5 text-[10px] font-semibold text-[#006B38]">Diizinkan</span>
+                </div>
+                <div class="flex items-center justify-between rounded-lg border border-[#ECF2EE] bg-white px-3 py-2 text-xs">
+                  <span class="text-[#1F372C]">Approve PR &amp; Penerbitan PO</span>
+                  <span class="inline-flex items-center gap-1 rounded-full bg-[#E6F6EC] px-2.5 py-0.5 text-[10px] font-semibold text-[#006B38]">Diizinkan</span>
+                </div>
+                <div class="flex items-center justify-between rounded-lg border border-[#ECF2EE] bg-white px-3 py-2 text-xs">
+                  <span class="text-[#1F372C]">Posting Stock Opname &amp; Depresiasi</span>
+                  <span class="inline-flex items-center gap-1 rounded-full bg-[#E6F6EC] px-2.5 py-0.5 text-[10px] font-semibold text-[#006B38]">Diizinkan</span>
+                </div>
+                <div class="flex items-center justify-between rounded-lg border border-[#ECF2EE] bg-white px-3 py-2 text-xs">
+                  <span class="text-[#1F372C]">Lihat &amp; Unduh Rekap Stok + HPP</span>
+                  <span class="inline-flex items-center gap-1 rounded-full bg-[#E6F6EC] px-2.5 py-0.5 text-[10px] font-semibold text-[#006B38]">Diizinkan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<template data-ls="</body>"></template>

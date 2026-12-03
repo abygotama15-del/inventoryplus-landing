@@ -1,0 +1,162 @@
+<!-- 4. WORKFLOW 5-STEP END-TO-END PIPELINE -->
+<section id="alur" class="relative overflow-hidden bg-[#052215] py-20 text-white sm:py-28">
+  <div class="pointer-events-none absolute -right-24 top-0 h-96 w-96 rounded-full bg-[#8DC600]/12 blur-3xl" aria-hidden="true"></div>
+  <div class="pointer-events-none absolute -left-24 bottom-0 h-96 w-96 rounded-full bg-[#3AC08A]/12 blur-3xl" aria-hidden="true"></div>
+
+  <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+      <div class="max-w-2xl">
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#9BE04D]">
+          Alur Operasional End-to-End
+        </p>
+        <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          Satu kali input,
+          <span class="font-serif font-medium italic text-[#9BE04D]">mengalir hingga rekap HPP.</span>
+        </h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-emerald-50/90">
+        Setiap dokumen terhubung otomatis dari permintaan barang, PO ke pemasok, penerimaan
+        gudang, hingga tagihan invoice dan laporan nilai persediaan.
+      </p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-5">
+      <button
+        type="button"
+        data-workflow-step="0"
+        aria-pressed="true"
+        class="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-[#8DC600]/80 bg-[#0D3D27] p-4 text-left shadow-[0_14px_34px_-14px_rgba(0,0,0,0.65)] transition-all"
+      >
+        <div class="flex items-center justify-between">
+          <span data-wf-num class="font-mono text-xs font-bold text-[#9BE04D]">01</span>
+          <span data-wf-code class="rounded-md bg-[#8DC600] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#052215]">PR</span>
+        </div>
+        <div class="mt-5">
+          <p class="text-sm font-bold text-white">Permintaan (PR)</p>
+          <p class="mt-1 font-mono text-[11px] text-emerald-100/85">PR-81783170AE73</p>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        data-workflow-step="1"
+        aria-pressed="false"
+        class="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-white/15 bg-white/[0.04] p-4 text-left transition-all hover:border-white/30 hover:bg-white/[0.08]"
+      >
+        <div class="flex items-center justify-between">
+          <span data-wf-num class="font-mono text-xs font-bold text-emerald-100">02</span>
+          <span data-wf-code class="rounded-md bg-white/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-50">PO</span>
+        </div>
+        <div class="mt-5">
+          <p class="text-sm font-bold text-white">Pesanan (PO)</p>
+          <p class="mt-1 font-mono text-[11px] text-emerald-100/85">PO-17464C05DF26</p>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        data-workflow-step="2"
+        aria-pressed="false"
+        class="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-white/15 bg-white/[0.04] p-4 text-left transition-all hover:border-white/30 hover:bg-white/[0.08]"
+      >
+        <div class="flex items-center justify-between">
+          <span data-wf-num class="font-mono text-xs font-bold text-emerald-100">03</span>
+          <span data-wf-code class="rounded-md bg-white/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-50">GR</span>
+        </div>
+        <div class="mt-5">
+          <p class="text-sm font-bold text-white">Penerimaan (GR)</p>
+          <p class="mt-1 font-mono text-[11px] text-emerald-100/85">GR-EBA80A1F0765</p>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        data-workflow-step="3"
+        aria-pressed="false"
+        class="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-white/15 bg-white/[0.04] p-4 text-left transition-all hover:border-white/30 hover:bg-white/[0.08]"
+      >
+        <div class="flex items-center justify-between">
+          <span data-wf-num class="font-mono text-xs font-bold text-emerald-100">04</span>
+          <span data-wf-code class="rounded-md bg-white/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-50">SO</span>
+        </div>
+        <div class="mt-5">
+          <p class="text-sm font-bold text-white">Mutasi &amp; Opname</p>
+          <p class="mt-1 font-mono text-[11px] text-emerald-100/85">SO-FA3673DDB4E0</p>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        data-workflow-step="4"
+        aria-pressed="false"
+        class="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-white/15 bg-white/[0.04] p-4 text-left transition-all hover:border-white/30 hover:bg-white/[0.08]"
+      >
+        <div class="flex items-center justify-between">
+          <span data-wf-num class="font-mono text-xs font-bold text-emerald-100">05</span>
+          <span data-wf-code class="rounded-md bg-white/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-50">HPP</span>
+        </div>
+        <div class="mt-5">
+          <p class="text-sm font-bold text-white">Invoice, Aset &amp; HPP</p>
+          <p class="mt-1 font-mono text-[11px] text-emerald-100/85">INV-2026-1108</p>
+        </div>
+      </button>
+    </div>
+
+    <div class="mt-6 rounded-3xl border border-white/15 bg-white/[0.04] p-6 backdrop-blur-sm sm:p-8">
+      <div id="workflow-spotlight" class="animate-panel-in grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-7">
+          <div class="flex flex-wrap items-center gap-3">
+            <span id="workflow-badge" class="rounded-full bg-[#8DC600]/20 px-3 py-1 font-mono text-xs font-semibold text-[#9BE04D]">
+              Tahap 01 · PR-81783170AE73
+            </span>
+          </div>
+          <h3 id="workflow-title" class="mt-4 text-2xl font-extrabold text-white">Permintaan Pembelian</h3>
+          <p id="workflow-summary" class="mt-3 text-sm leading-relaxed text-emerald-50/90 sm:text-base">
+            Tim gudang atau cabang membuat draft kebutuhan barang beserta lokasi tujuan dan tanggal dibutuhkan, lalu mengajukan persetujuan secara terstruktur.
+          </p>
+
+          <div class="mt-5 flex items-start gap-2.5 rounded-2xl border border-[#8DC600]/35 bg-[#0A3521] px-4 py-3 text-xs text-emerald-50">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles mt-0.5 h-4 w-4 shrink-0 text-[#9BE04D]" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
+            <div>
+              <span class="font-bold text-[#9BE04D]">Otomatisasi sistem: </span>
+              <span id="workflow-trigger">Notifikasi persetujuan otomatis dikirim ke penanggung jawab anggaran.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-white/12 bg-[#041A10]/85 p-5 lg:col-span-5">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-100">
+            Yang Tercatat Otomatis
+          </p>
+          <ul id="workflow-outcomes" class="mt-4 space-y-3">
+            <li class="flex items-start gap-2.5 text-sm text-emerald-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check mt-0.5 h-4 w-4 shrink-0 text-[#3AC08A]" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+              <span>Draft permintaan dapat dilanjutkan kapan saja sebelum diajukan</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-emerald-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check mt-0.5 h-4 w-4 shrink-0 text-[#3AC08A]" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+              <span>Terhubung langsung dengan lokasi penyimpanan dan katalog barang</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-emerald-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check mt-0.5 h-4 w-4 shrink-0 text-[#3AC08A]" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+              <span>Mencegah pembelian duplikat karena riwayat PR terekam jelas</span>
+            </li>
+          </ul>
+
+          <div class="mt-5 flex items-center justify-between border-t border-white/15 pt-4">
+            <span id="workflow-counter" class="text-xs text-emerald-100/85">Langkah 1 dari 5</span>
+            <button
+              id="workflow-next-btn"
+              type="button"
+              class="inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-bold text-[#9BE04D] hover:bg-white/10 hover:text-white"
+            >
+              Tahap berikutnya
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<template data-ls="</body>"></template>
